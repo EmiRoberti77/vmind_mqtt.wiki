@@ -72,7 +72,7 @@ MQTT (Message Queuing Telemetry Transport) is a lightweight and efficient messag
 ### 4. AWS IoT Core
 - **Description:** A managed cloud service supporting MQTT for IoT applications.
 - **Key Features:**
-  - Seamless integration with AWS services.
+  - Integration into AWS services.
   - High scalability and reliability.
   - Secure by default with built-in authentication and encryption.
 
